@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import SpeedInsights from '@vercel/speed-insights/astro';
 
 interface Props {
   title: string;
@@ -54,5 +55,6 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://ioannisl
   Skip to content
 </a>
 <slot />
+<SpeedInsights />
 </body>
 </html>
